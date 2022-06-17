@@ -2,17 +2,17 @@ The following tables contain components needed to assemble the StarPointer senso
 
 | Designator                             | Value                            | Package      | Quantity | Datasheet                                                                         |
 |----------------------------------------|----------------------------------|--------------|----------|-----------------------------------------------------------------------------------|
-| R1                                     | 1MΩ                              | SMD 0805     | 1        |                                                                                   |
-| R2, R3                                 | 100KΩ                            | SMD 0805     | 2        |                                                                                   |
-| R4                                     | 10KΩ                             | SMD 0805     | 1        |                                                                                   |
-| R5                                     | 680Ω                             | SMD 0805     | 1        |                                                                                   |
-| R6                                     | 1.5KΩ                            | SMD 0805     | 1        |                                                                                   |
-| R7, R8                                 | 22Ω                              | SMD 0805     | 2        |                                                                                   |
-| C1, C2                                 | 22pF                             | SMD 0805     | 2        |                                                                                   |
-| C3, C4                                 | 15pF                             | SMD 0805     | 2        |                                                                                   |
-| C5, C6, C7, C8, C9, C10, C11, C14, C15 | 0.1μF                            | SMD 0805     | 9        |                                                                                   |
-| C12                                    | 0.01μF                           | SMD 0805     | 1        |                                                                                   |
-| C13, C16                               | 1μF                              | SMD 0805     | 2        |                                                                                   |
+| R1                                     | [1MΩ](https://s.click.aliexpress.com/e/_A07SkV)                              | SMD 0805     | 1        |                                                                                   |
+| R2, R3                                 | [100KΩ](https://s.click.aliexpress.com/e/_A07SkV)                            | SMD 0805     | 2        |                                                                                   |
+| R4                                     | [10KΩ](https://s.click.aliexpress.com/e/_A07SkV)                             | SMD 0805     | 1        |                                                                                   |
+| R5                                     | [680Ω](https://s.click.aliexpress.com/e/_A07SkV)                             | SMD 0805     | 1        |                                                                                   |
+| R6                                     | [1.5KΩ](https://s.click.aliexpress.com/e/_A07SkV)                            | SMD 0805     | 1        |                                                                                   |
+| R7, R8                                 | [22Ω](https://s.click.aliexpress.com/e/_A07SkV)                              | SMD 0805     | 2        |                                                                                   |
+| C1, C2                                 | [22pF](https://s.click.aliexpress.com/e/_9wKSB3)                             | SMD 0805     | 2        |                                                                                   |
+| C3, C4                                 | [15pF](https://s.click.aliexpress.com/e/_9wKSB3)                             | SMD 0805     | 2        |                                                                                   |
+| C5, C6, C7, C8, C9, C10, C11, C14, C15 | [0.1μF](https://s.click.aliexpress.com/e/_9wKSB3)                            | SMD 0805     | 9        |                                                                                   |
+| C12                                    | [0.01μF](https://s.click.aliexpress.com/e/_9wKSB3)                           | SMD 0805     | 1        |                                                                                   |
+| C13, C16                               | [1μF](https://s.click.aliexpress.com/e/_9wKSB3)                              | SMD 0805     | 2        |                                                                                   |
 | D1                                     | RED LED                          | SMD 0805     | 1        |                                                                                   |
 | FB1                                    | 5mm Axial Ferrite Bead           | THT          | 1        |                                                                                   |
 | Y1                                     | 32.768kHz Crystal                | AT-310 (3mm) | 1        |                                                                                   |
