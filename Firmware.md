@@ -9,6 +9,26 @@ Following software and hardware components are necessary to compile and flash th
 
 This firmware is developed in a Linux environment, and therefore it is recommended to use a Linux-based system to build the firmware.
 
+The complete source code of the StarPointer firmware is available on the [GitHub repository](https://github.com/dilshan/star-pointer/). Use the following commands to obtain the source code with the LibOpenCM3 library:
+
+```
+git clone git@github.com:dilshan/star-pointer.git
+cd star-pointer/
+git submodule update --init --recursive
+```
+After cloning the source code, issue the following commands to compile the firmware:
+
+```
+cd firmware/libopencm3/
+make
+
+cd ..
+make
+``
+After the successful compilation, the `starpointer.hex` file may need to generate in the firmware directory.
+
+The compiled firmware binary is also available to download in the [release](https://github.com/dilshan/star-pointer/releases) section of this project repository.
+
 ## Flash firmware
 
 ## Monitoring the firmware logs
