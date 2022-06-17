@@ -29,3 +29,8 @@ The following tables contain components needed to assemble the StarPointer senso
 | M1 - Module                            | [ADXL345 Module](https://s.click.aliexpress.com/e/_ASlEb3)                   | THT Module   | 1        | https://www.analog.com/media/en/technical-documentation/data-sheets/adxl345.pdf   |
 | M2 - Module                            | [HMC5883L Module](https://shop.wtihk.com/index.php?route=product/product&product_id=124)                  | THT Module   | 1        | https://cdn-shop.adafruit.com/datasheets/HMC5883L_3-Axis_Digital_Compass_IC.pdf   |
 | BT1 - Battery                          | 3V Lithium cell battery          |              | 1        | https://www.panasonic-batteries.com/en/specialty/lithium-coin/coin-lithium-cr1220 |
+
+In addition to the above components, the following modules and tools are required to test this unit:
+
+ - [ST-Link/V2 programmer](https://www.st.com/en/development-tools/st-link-v2.html)
+ - [3.3V USB to TTL serial adapter](https://s.click.aliexpress.com/e/_9QJSvR)
