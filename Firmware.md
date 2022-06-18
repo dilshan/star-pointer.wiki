@@ -43,3 +43,33 @@ If `stlink-gui` is not detecting the MCU, follow the steps given below:
 2. Click the _Connect_ button at `stlink-gui` and immediately remove the short-circuit applied in _JP1_.
 
 ## Monitoring the firmware logs
+
+Firmware logs can use to identify the firmware/device issues. To access the firmware logs, connect the 3.3V USB to TTL serial adapter to the _J1_ port. 
+
+![Serial terminal pinouts](images/starpointer-serial.jpg)
+
+The firmware logs can view using a serial console tool such as _minicom_ with the following parameters:
+
+- baud rate: `38400`
+- Data bits: `8`
+- Parity bit: `No`
+- Stop bit: `1`
+
+If all the modules and peripherals are working fine, the serial console must display a log message similar to the below listing:
+
+```
+SysTick verification completed
+Initialize I2C interface 2
+Initialize magnetometer
+Compass scale = 0.920000
+Initialize accelerometer
+Loading user configuration
+Latitdue : 0.000000
+Longitude : 0.000000
+Offset MAG: 0.000000
+Offset INC: 0.000000
+Initialize RTC
+TIME = 15:7:11
+DATE = 15-0-2022
+Setup USB CDC interface
+```
