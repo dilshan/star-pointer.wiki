@@ -31,7 +31,7 @@ The above configuration should be done only once. After setting up the StarPoint
 
 ![Telescopes window](images/telescope-start.jpg)
 
-StarPointer and Stellarium must have the **same** date/time and location to get accurate results.
+StarPointer and Stellarium must have the **same** date/time and location to get accurate results.  If the date/time and the location coordinates do not match, the Stellarium will show erroneous results, and the telescope movements will begin to appear with glitches. 
 
 All the above-mentioned Stellarium configuration steps are shown in the [video available here](https://youtu.be/OOE7l4sul2Y).
 
