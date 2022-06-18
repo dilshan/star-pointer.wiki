@@ -10,3 +10,15 @@ StarPointer sensor kit is specifically developed to work with the desktop versio
 5. Click the telescope icon at the bottom of the Stellarium screen. (or press Ctrl + 0)
 6. On the "Slew telescope to" window press the _Configure telescopes..._ button.
 7. Click _Add a new telescope_ button.
+
+![Add new telescope window](images/add-new-telescope-config.jpg)
+
+8. Enter the following values to the "Add new telescope" window:
+
+   - Telescope controlled by: Stellarium, directly through a serial port
+   - Telescope name: StarPointer
+   - Coordinate system: Equinox of the day (JNow)
+   - Serial port: select the serial port which connects the StarPointer sensor kit
+   - Device model: Meade LX200 (compatible)
+
+9. Press _OK_ button to add a new telescope to the "Telescopes" window.
