@@ -12,7 +12,7 @@ Before compiling the sync tool, install the [_TLazSerial_](https://github.com/di
 
 Using the StarPointer sync tool user can change the date/time, location, RA (right ascension), and DEC (declination) offsets of the sensor kit. 
 
-![StarPointer Sync tool](images/starpointer-sync.jpg)
+![StarPointer Sync tool](images/starpointer-sync-v2.jpg)
 
 **A** - Use these dropdown controls to select the observation location. This location must be the same as the _Stellarium_ observation location. 
 
