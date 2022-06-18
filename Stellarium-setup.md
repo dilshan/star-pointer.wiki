@@ -1,6 +1,6 @@
 StarPointer sensor kit is specifically developed to work with the desktop versions of the [Stellarium astronomy software](http://stellarium.org). To work with the StarPointer sensor kit, this unit needs to be configured as a telescope in the Stellarium software. The configuration steps are listed below:
 
-1. On the main screen, press the _Configuration Window_ button (or F2).
+1. On main screen, press the _Configuration Window_ button (or F2).
 2. Select the _Plugins_ tab.
 3. Find the _Telescope Control_ plugin and tick the _Load at startup_ checkbox.
 4. Restart the Stellarium
