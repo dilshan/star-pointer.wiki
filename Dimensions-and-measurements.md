@@ -2,10 +2,20 @@
 
 ![Dimensions of the PCB](images/starpointer-brd.jpg)
 
-All the distances are in mm
+_All the distances are in mm_
+
+- Width of the PCB: 82.5mm
+- Height of the PCB: 22.5mm
+- Depth of the assembled PCB without modules: 17mm (approx.)
+- Weight without battery and modules: 10.5g (approx.)
 
 ## Enclosure
 
 ![Dimensions of the enclosure](images/starpointer-enclosure.jpg)
 
-All the distances are in mm
+_All the distances are in mm_
+
+- Width of the PCB: 123.0mm
+- Height of the PCB: 35.5mm
+- Depth of the enclosure: 17mm
+- Weight without PCB: 10.5g (approx.)
