@@ -3,7 +3,7 @@ StarPointer sensor kit is specifically developed to work with the desktop versio
 1. On the main screen, press the _Configuration Window_ button (or F2).
 2. Select the _Plugins_ tab.
 3. Find the _Telescope Control_ plugin and tick the _Load at startup_ checkbox.
-4. Restart the Stellarium
+4. Restart the Stellarium.
 
 ![Telescope control plugin](images/telescope-control.jpg)
 
