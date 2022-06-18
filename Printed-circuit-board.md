@@ -1,4 +1,4 @@
-The printed circuit board (PCB) of this module is designed using KiCAD. The dimension of the PCB is 82.5mm × 22.5mm. To build this PCB we used, 1.6mm FR4 board with a 1oz thickness of copper.
+The printed circuit board (PCB) of this module is designed using [KiCAD](https://www.kicad.org). The dimension of the PCB is 82.5mm × 22.5mm. To build this PCB we used, 1.6mm FR4 board with a 1oz thickness of copper.
 
 The parameters which we used to manufacture the PCB is in the below table:
 
