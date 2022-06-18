@@ -8,3 +8,5 @@ StarPointer sensor kit is specifically developed to work with the desktop versio
 ![Telescope control plugin](images/telescope-control.jpg)
 
 5. Click the telescope icon at the bottom of the Stellarium screen. (or press Ctrl + 0)
+6. On the "Slew telescope to" window press the _Configure telescopes..._ button.
+7. Click _Add a new telescope_ button.
