@@ -37,6 +37,8 @@ To flash the firmware connect ST-LINK/V2 USB programmer to the _J2_ ICP port.
 
 To flash the firmware, use the `stlink-gui` tool with a `0x08000000` memory offset.
 
+![STlink GUI memory offset configuration](images/stlink-gui-stm32f103c8-starpointer-fw.jpg)
+
 If `stlink-gui` is not detecting the MCU, follow the steps given below:
 
 1. Short-circuit the _JP1_ jumper
