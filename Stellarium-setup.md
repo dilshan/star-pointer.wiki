@@ -33,4 +33,6 @@ The above configuration should be done only once. After setting up the StarPoint
 
 StarPointer and Stellarium must have the **same** date/time and location to get accurate results.
 
+All the above-mentioned Stellarium configuration steps are shown in the [video available here](https://youtu.be/OOE7l4sul2Y).
+
 If StarPointer is not properly aligning, reconfigure the sensor kit using the [StarPointer sync tool](StarPointer-Sync-tool). Also, a weak backup battery or a strong magnetic field can produce erroneous results with the StarPointer sensor kit.
