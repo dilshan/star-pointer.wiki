@@ -30,3 +30,7 @@ The above configuration should be done only once. After setting up the StarPoint
 3. On the "Telescopes" window, select StarPointer and press the _Start_ button.
 
 ![Telescopes window](images/telescope-start.jpg)
+
+StarPointer and Stellarium must have the **same** date/time and location to get accurate results.
+
+If StarPointer is not properly aligning, reconfigure the sensor kit using the [StarPointer sync tool](StarPointer-Sync-tool). Also, a weak backup battery or a strong magnetic field can produce erroneous results with the StarPointer sensor kit.
