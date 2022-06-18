@@ -12,6 +12,6 @@ The most suggested soldering order lists in below:
 8. Solder USB-B micro connector.
 9. Plug ADXL345 and HM5883L modules to _M1_ and _M2_ sockets.
 10. Insert a 3V CR1220 type Lithium battery into the battery holder.
-11. Connect ST-Link/V2 programmer to the PCB and flash the microcontroller.
+11. Connect ST-Link/V2 programmer to the PCB and [flash the microcontroller](Firmware#flash-firmware).
 
 All the above soldering steps are clearly shown in the [video available here](https://youtu.be/OOE7l4sul2Y).
