@@ -16,7 +16,7 @@ Using the StarPointer sync tool user can change the date/time, location, RA (rig
 
 **A** - Use these dropdown controls to select the observation location. This location must be the same as the _Stellarium_ observation location. 
 
-**B** - RA (right ascension) and DEC (declination) offsets. These values vary from location to location, and the correct values can obtain from [https://www.magnetic-declination.com].
+**B** - RA (right ascension) and DEC (declination) offsets. These values vary from location to location, and the correct values can obtain from [https://www.magnetic-declination.com](https://www.magnetic-declination.com).
 
 **C** - Time zone and current date/time.
 
