@@ -29,3 +29,4 @@ The above configuration should be done only once. After setting up the StarPoint
 2. On the "Slew telescope to" window, press the _Configure telescopes..._ button.
 3. On the "Telescopes" window, select StarPointer and press the _Start_ button.
 
+![Telescopes window](images/telescope-start.jpg)
