@@ -1,3 +1,5 @@
+![StarPointer](images/starpointer.jpg)
+
 StarPointer is a virtual electronic finderscope for astronomical telescopes. This device works with Stellarium and helps the observer identify objects in the sky. 
 
 This sensor kit builds around the STM32F103C8 microcontroller, ADXL345 3-axis accelerometer, and HMC5883L 3-axis magnetometer. It communicates with the PC using the inbuilt USB peripheral of the STM32F103C8 microcontroller. 
