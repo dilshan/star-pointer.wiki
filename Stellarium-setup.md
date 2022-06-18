@@ -8,7 +8,7 @@ StarPointer sensor kit is specifically developed to work with the desktop versio
 ![Telescope control plugin](images/telescope-control.jpg)
 
 5. Click the telescope icon at the bottom of the Stellarium screen. (or press Ctrl + 0)
-6. On the "Slew telescope to" window press the _Configure telescopes..._ button.
+6. On the "Slew telescope to" window, press the _Configure telescopes..._ button.
 7. Click _Add a new telescope_ button.
 
 ![Add new telescope window](images/add-new-telescope-config.jpg)
@@ -21,4 +21,11 @@ StarPointer sensor kit is specifically developed to work with the desktop versio
    - **Serial port**: select the serial port which connects the StarPointer sensor kit
    - **Device model**: Meade LX200 (compatible)
 
-9. Press _OK_ button to add a new telescope to the "Telescopes" window.
+9. Press the _OK_ button to add a new telescope to the "Telescopes" window.
+
+The above configuration should be done only once. After setting up the StarPointer as a telescope, the user can start the sensor kit as follows:
+
+1. Click the telescope icon at the bottom of the Stellarium screen. (or press Ctrl + 0)
+2. On the "Slew telescope to" window, press the _Configure telescopes..._ button.
+3. On the "Telescopes" window, select StarPointer and press the _Start_ button.
+
