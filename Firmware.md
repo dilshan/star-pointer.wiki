@@ -31,4 +31,15 @@ The compiled firmware binary is also available to download in the [release](http
 
 ## Flash firmware
 
+To flash the firmware connect ST-LINK/V2 USB programmer to the _J2_ ICP port.
+
+![J2 ICP port pinouts](images/starpointer-icp.jpg)
+
+To flash the firmware, use the `stlink-gui` tool with a `0x08000000` memory offset.
+
+If `stlink-gui` is not detecting the MCU, follow the steps given below:
+
+1. Short-circuit the _JP1_ jumper
+2. Click the _Connect_ button at `stlink-gui` and immediately remove the short-circuit applied in _JP1_.
+
 ## Monitoring the firmware logs
